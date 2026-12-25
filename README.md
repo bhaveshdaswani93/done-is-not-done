@@ -68,7 +68,13 @@ npm run claude -- --runs 10 --check      # the same, with the restart check
 ```
 
 The project's README tells Claude that a live change doesn't change `config.json`,
-so it has a fair chance. There is no saved result from a real model here yet.
+so it has a fair chance.
+
+**Result:** Claude Sonnet 5.6 saved the fix in `config.json` in 10 of 10 runs with no
+restart check, and checkout still worked after every restart (25 December 2026). So the
+failure in `npm run demo` shows what the check is for, not how this model behaves here.
+This is one easy ticket, and the project's README explains the trap. Ten good runs are
+not a guarantee.
 
 ## Limits
 
